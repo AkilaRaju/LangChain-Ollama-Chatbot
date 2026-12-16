@@ -1,0 +1,3 @@
+[submodule "LangChain-Ollama-Chatbot"]
+	path = LangChain-Ollama-Chatbot
+	url = https://github.com/AkilaRaju/LangChain-Ollama-Chatbot.git
